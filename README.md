@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Portkey equips AI teams with everything they need to go to production - Gateway, Observability, Guardrails, Governance, and Prompt Management, all in one platform.
+Portkey provides a production stack for generative AI teams, offering an AI Gateway, observability, guardrails, governance, and prompt management in a single platform. It enables enterprises to access over 1,600 large language models via a unified API, allowing developers to focus on building applications rather than model integration and management.
 
 **Areas:** AI Gateway · Gateways · Governance · Guardrails · Observability · Prompt Management
 
@@ -136,6 +136,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Portkey Agentic Access](https://apis.io/agentic-access/portkey/portkey-agentic-access/)
 
+#### JSON Schema (118)
+
+The data models the API reads and writes.
+
+- [ApiKeyObject](https://apis.io/schemas/portkey/portkey-api-key-object/)
+- [ApiKeyObjectList](https://apis.io/schemas/portkey/portkey-api-key-object-list/)
+- [Assistant](https://apis.io/schemas/portkey/portkey-assistant-object/)
+- [AuditLogObjectList](https://apis.io/schemas/portkey/portkey-audit-log-object-list/)
+- [Batch](https://apis.io/schemas/portkey/portkey-batch/)
+- [Bedrock Params](https://apis.io/schemas/portkey/portkey-bedrock-batch-job/)
+- [Bedrock Params](https://apis.io/schemas/portkey/portkey-bedrock-finetune-job/)
+- [BulkUpdateMcpIntegrationCapabilities](https://apis.io/schemas/portkey/portkey-bulk-update-mcp-integration-capabilities/)
+- [BulkUpdateMcpIntegrationWorkspaces](https://apis.io/schemas/portkey/portkey-bulk-update-mcp-integration-workspaces/)
+- [BulkUpdateMcpServerCapabilities](https://apis.io/schemas/portkey/portkey-bulk-update-mcp-server-capabilities/)
+- [BulkUpdateMcpServerUserAccess](https://apis.io/schemas/portkey/portkey-bulk-update-mcp-server-user-access/)
+- [BulkUpdateModelsRequest](https://apis.io/schemas/portkey/portkey-bulk-update-models-request/)
+- [BulkUpdateWorkspacesRequest](https://apis.io/schemas/portkey/portkey-bulk-update-workspaces-request/)
+- [CollectionWithChildCollections](https://apis.io/schemas/portkey/portkey-collection-with-child-collections/)
+- [CollectionWithDetails](https://apis.io/schemas/portkey/portkey-collection-with-details/)
+- [CreateApiKeyObject](https://apis.io/schemas/portkey/portkey-create-api-key-object/)
+- [CreateAssistantRequest](https://apis.io/schemas/portkey/portkey-create-assistant-request/)
+- [CreateChatCompletionRequest](https://apis.io/schemas/portkey/portkey-create-chat-completion-request/)
+- [CreateChatCompletionResponse](https://apis.io/schemas/portkey/portkey-create-chat-completion-response/)
+- [CreateCompletionRequest](https://apis.io/schemas/portkey/portkey-create-completion-request/)
+- [CreateCompletionResponse](https://apis.io/schemas/portkey/portkey-create-completion-response/)
+- [CreateEmbeddingRequest](https://apis.io/schemas/portkey/portkey-create-embedding-request/)
+- [CreateEmbeddingResponse](https://apis.io/schemas/portkey/portkey-create-embedding-response/)
+- [CreateFileRequest](https://apis.io/schemas/portkey/portkey-create-file-request/)
+- [CreateGuardrailRequest](https://apis.io/schemas/portkey/portkey-create-guardrail-request/)
+- …and 93 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Portkey Context](https://apis.io/jsonld/portkey/portkey-context/)
+
 #### Collections (52)
 
 Postman and Open Collection request collections.
@@ -166,6 +203,43 @@ Postman and Open Collection request collections.
 - [Portkey Analytics > Graphs Labels API](https://apis.io/collections/portkey/open-portkey-labels-api/)
 - [Portkey Analytics > Graphs Logs API](https://apis.io/collections/portkey/open-portkey-logs-api/)
 - …and 27 more published on APIs.io
+
+#### Overlays (51)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Portkey Analytics Graphs Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-analytics-graphs-api-phrasing-overlay/)
+- [Portkey Analytics Groups Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-analytics-groups-api-phrasing-overlay/)
+- [Portkey Analytics Summary Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-analytics-summary-api-phrasing-overlay/)
+- [Portkey Api Keys Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-api-keys-api-phrasing-overlay/)
+- [Portkey Assistants Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-assistants-api-phrasing-overlay/)
+- [Portkey Audio Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-audio-api-phrasing-overlay/)
+- [Portkey Audit Logs Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-audit-logs-api-phrasing-overlay/)
+- [Portkey Batch Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-batch-api-phrasing-overlay/)
+- [Portkey Chat Completions Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-chat-completions-api-phrasing-overlay/)
+- [Portkey Collections Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-collections-api-phrasing-overlay/)
+- [Portkey Completions Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-completions-api-phrasing-overlay/)
+- [Portkey Configs Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-configs-api-phrasing-overlay/)
+- [Portkey Embeddings Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-embeddings-api-phrasing-overlay/)
+- [Portkey Feedback Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-feedback-api-phrasing-overlay/)
+- [Portkey Files Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-files-api-phrasing-overlay/)
+- [Portkey Fine Tuning Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-fine-tuning-api-phrasing-overlay/)
+- [Portkey Finetune Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-finetune-api-phrasing-overlay/)
+- [Portkey Guardrails Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-guardrails-api-phrasing-overlay/)
+- [Portkey Images Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-images-api-phrasing-overlay/)
+- [Portkey Integrations Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-integrations-api-phrasing-overlay/)
+- [Portkey Integrations Models Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-integrations-models-api-phrasing-overlay/)
+- [Portkey Integrations Workspaces Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-integrations-workspaces-api-phrasing-overlay/)
+- [Portkey Labels Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-labels-api-phrasing-overlay/)
+- [Portkey Logs Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-logs-api-phrasing-overlay/)
+- [Portkey Logs Export Api Phrasing Overlay](https://apis.io/overlays/portkey/portkey-logs-export-api-phrasing-overlay/)
+- …and 26 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Portkey API Rules](https://apis.io/rules/portkey/portkey-rules/)
 
 #### Security (2)
 
@@ -211,18 +285,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.1** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.6** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 50.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 78.9 |
+| Discoverability | 64.3 |
+| Contract quality | 55.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 76.2 |
 | Developer ergonomics | 61.2 |
-| Access clarity | 76.3 |
+| Access clarity | 72.3 |
 
-**Agent readiness 37.4** — agent-ready
+**Agent readiness 39.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -233,7 +307,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | unknown |
@@ -247,6 +321,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
