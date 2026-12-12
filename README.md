@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Portkey provides a production stack for generative AI teams, offering an AI Gateway, observability, guardrails, governance, and prompt management in a single platform. It enables enterprises to access over 1,600 large language models via a unified API, allowing developers to focus on building applications rather than model integration and management.
+Portkey delivers a comprehensive production stack tailored for generative AI teams, combining an AI Gateway, full‑stack observability, robust guardrails, governance tools, and prompt management into a single, unified platform. Enterprises can securely access more than 1,600 large language models through a single API, simplifying integration and allowing developers to concentrate on building innovative applications rather than handling model logistics. The service emphasizes enterprise‑grade security, compliance, and scalability, making it suitable for production workloads across diverse industries.
 
 **Areas:** AI Gateway · Gateways · Governance · Guardrails · Observability · Prompt Management
 
@@ -136,7 +136,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Portkey Agentic Access](https://apis.io/agentic-access/portkey/portkey-agentic-access/)
 
-#### JSON Schema (118)
+#### JSON Schema (154)
 
 The data models the API reads and writes.
 
@@ -165,7 +165,7 @@ The data models the API reads and writes.
 - [CreateEmbeddingResponse](https://apis.io/schemas/portkey/portkey-create-embedding-response/)
 - [CreateFileRequest](https://apis.io/schemas/portkey/portkey-create-file-request/)
 - [CreateGuardrailRequest](https://apis.io/schemas/portkey/portkey-create-guardrail-request/)
-- …and 93 more published on APIs.io
+- …and 129 more published on APIs.io
 
 #### JSON-LD (1)
 
